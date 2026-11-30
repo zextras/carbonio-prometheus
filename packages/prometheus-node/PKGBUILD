@@ -22,8 +22,8 @@ source=(
   "${pkgname}.service"
   "node_packages.sh"
 )
-sha256sums_aarch64=('96d82b3b261803f89815b325601cbbc58f49cd8265617bfde1527211934bdd48')
-sha256sums_x86_64=('5c00c5234f1ee45900b25539a5a0ab82146a098c15c16a4ec3bc855b597a6477')
+source_aarch64=("https://github.com/prometheus/node_exporter/releases/download/v${pkgver}/node_exporter-${pkgver}.linux-arm64.tar.gz")
+source_x86_64=("https://github.com/prometheus/node_exporter/releases/download/v${pkgver}/node_exporter-${pkgver}.linux-amd64.tar.gz")
 sha256sums=(
   '8f7ca757c4a98ce33e77c41c1915c6699173dc5535af3c6006b6e091ef7f9d11'
   '15d9ea91aac5a244cb26dfa5f0965dd97bc00a022e2176ceeaeeab4064995bae'
