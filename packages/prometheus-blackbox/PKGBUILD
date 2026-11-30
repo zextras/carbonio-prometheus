@@ -1,6 +1,6 @@
 pkgname="carbonio-prometheus-blackbox-exporter"
-pkgver="0.28.0"
-pkgrel="2"
+pkgver="0.29.1"
+pkgrel="1"
 pkgdesc="Blackbox exporter for open-source systems monitoring and alerting toolkit"
 maintainer="Zextras <packages@zextras.com>"
 url="https://zextras.com"
@@ -26,8 +26,12 @@ sha256sums=(
   '214351f9e85a8056b650e1bbe9631ca9c94bb786832c5c6b5a7df83f11093571'
   'd54cafdd9d744c96b3a333951cfb82db49d6c35ff6ea9c5a137f05187ae682ce'
 )
-sha256sums_aarch64=('63312be0983d85e5109710a7dc93df3051157ae581853fa3655d171cc1b2806e')
-sha256sums_x86_64=('caf5d242fb1cf6d5cb678f3f799f22703d4fafea26b03dcbbd7e1f1825e06329')
+sha256sums_aarch64=(
+  'c597b0d442c02c0f2c8f691cbc7784216c786fada28f300c7b914e1f94523834'
+)
+sha256sums_x86_64=(
+  'b82b81839e6317e84fdd367f46d7ddd3b773fa09cbe2e3d5633a59171d741e76'
+)
 
 package() {
   if [ "${CARCH}" = "aarch64" ]; then

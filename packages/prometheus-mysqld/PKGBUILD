@@ -1,5 +1,5 @@
 pkgname="carbonio-prometheus-mysqld-exporter"
-pkgver="0.20.0"
+pkgver="0.21.0"
 pkgrel="1"
 pkgdesc="Mysqld exporter for open-source systems monitoring and alerting toolkit"
 maintainer="Zextras <packages@zextras.com>"
@@ -27,8 +27,8 @@ sha256sums=(
   '66148952a85c25ed6fc1e825bcfcd972be6ce4d31cbca682256e0e5639f4c0cc'
   '334736e422cbcc875f1c6d87c5e2f885ea3daa4ee4c981205314e64581c2e68e'
 )
-sha256sums_aarch64=('837804c0a59cbe1f3ab46670dec1b4c37940c8d48062374691b27f1f37abf8dd')
-sha256sums_x86_64=('5773496e9962ca3817b3599fe4d74f218c95c1295eb2a742462df8e035fe51bd')
+sha256sums_aarch64=('15e9dc9749a4cec2ddcb8195f1c4ff04ba4edc9ad6269efc4ee174aa1c7d5c07')
+sha256sums_x86_64=('dc38d4173ab07d1e2ec8699a3957d29d31c0b9619822cc3a451771c468f704c7')
 
 package() {
   cd "${srcdir}/"
