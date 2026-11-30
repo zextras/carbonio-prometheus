@@ -34,7 +34,7 @@ sha256sums=(
 
 build() {
   cd "${srcdir}/openldap_exporter-${upstream_ver}/"
-  CGO_ENABLED=0 make build
+  CGO_ENABLED=0 make compile
 }
 
 package() {
