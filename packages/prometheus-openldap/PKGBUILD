@@ -1,7 +1,7 @@
 pkgname="carbonio-prometheus-openldap-exporter"
-pkgver="3.0.0"
-upstream_ver="2.0.1"
-pkgrel="2"
+pkgver="3.1.0"
+upstream_ver="2.1.1"
+pkgrel="1"
 pkgdesc="OpenLDAP exporter for open-source systems monitoring and alerting toolkit"
 maintainer="Zextras <packages@zextras.com>"
 url="https://zextras.com"
@@ -25,7 +25,7 @@ source=(
   "${pkgname}-consul.hcl"
 )
 sha256sums=(
-  '4af2e6901b2fc3dde4acdb143653d79e06a18bf8fd0138c7a3c6f8aeb10a2dde'
+  '30e7a347abd2fa20ee99c84b3310f7299ae09e24e81a8c0cee28f005d9c483e9'
   '7ec0ee86cfb67b268f12c2d76f986a9ad321874a169ba3814ee8e9fa956248b7'
   'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855'
   'b200beac97a3840adefbd6431ebd9107646f1353b438f970c6281a2bc0db1dac'
