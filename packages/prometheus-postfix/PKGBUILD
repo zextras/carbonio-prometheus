@@ -1,6 +1,6 @@
 pkgname="carbonio-prometheus-postfix-exporter"
 pkgver="1.0.0"
-pkgrel="3"
+pkgrel="4"
 pkgdesc="Prometheus exporter for Postfix mail queue statistics"
 maintainer="Zextras <packages@zextras.com>"
 url="https://zextras.com"
@@ -30,7 +30,7 @@ source=(
 sha256sums=(
   'bd0efcb77995ea5f1cf314778c0bfc54e085ed877f75d580805266bcff81c32d'
   'b876f3fb7cdf3888eb444c755799166c0f596879d6856eab00d49465774c68dc'
-  '07bb9ee63a93798d825ce5a19368bf5640ac479b563c42f4aa75ba21c25aef9b'
+  'e7c8414da1e1b4afe33df5c8fdc60aa92d4d543c6e0a297bf591dd8430f3cc6c'
   'd73fe9e4bd494e81d712bed5868a06e77470d74505cd2f7bfa47cf4e8ce146d5'
 )
 

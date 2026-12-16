@@ -1,6 +1,6 @@
 pkgname="carbonio-prometheus-haproxy-exporter"
 pkgver="0.15.0"
-pkgrel="4"
+pkgrel="5"
 pkgdesc="Prometheus exporter for haproxy"
 maintainer="Zextras <packages@zextras.com>"
 url="https://zextras.com"
@@ -21,7 +21,7 @@ source_aarch64=("https://github.com/prometheus/haproxy_exporter/releases/downloa
 source_x86_64=("https://github.com/prometheus/haproxy_exporter/releases/download/v${pkgver}/haproxy_exporter-${pkgver}.linux-amd64.tar.gz")
 sha256sums=(
   '9e5134ce9352d5f70f84b3748e477423eaf3efa4471afcdfc54b45add154d16f'
-  'fe724dfd60af884009d2938d267a7a30aa8dcc76832707da77414fdebe8d6d2e'
+  '0b2708e427e33a9bb044245dba42502c470d844f274973d09c59503ffa608902'
   'bc706d8b9310d40576edc681889b89991308c2fa3da9e9e73cfa920fddb17acb'
 )
 sha256sums_aarch64=('58dfc17236c8a6f74ccdc290de976a0aa79d50e47a8d1b35bde038190391ce5d')

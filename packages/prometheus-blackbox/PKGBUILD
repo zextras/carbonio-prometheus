@@ -1,6 +1,6 @@
 pkgname="carbonio-prometheus-blackbox-exporter"
 pkgver="0.29.1"
-pkgrel="1"
+pkgrel="2"
 pkgdesc="Blackbox exporter for open-source systems monitoring and alerting toolkit"
 maintainer="Zextras <packages@zextras.com>"
 url="https://zextras.com"
@@ -22,7 +22,7 @@ source_x86_64=("https://github.com/prometheus/blackbox_exporter/releases/downloa
 source_aarch64=("https://github.com/prometheus/blackbox_exporter/releases/download/v${pkgver}/blackbox_exporter-${pkgver}.linux-arm64.tar.gz")
 sha256sums=(
   '926085ac345712705f4ee202e1b6f751f5e9a7283e45a5e1ded4509a6cd14e47'
-  'c34316d2f81b877cb32e9337dc8cd39cafde70f486a2fe0e275629e8715b7b6c'
+  '036676e8aec1ad05a07e72e316db68c53cbddbe9ae7cf7a3c0e5448a1e873a06'
   '214351f9e85a8056b650e1bbe9631ca9c94bb786832c5c6b5a7df83f11093571'
   'd54cafdd9d744c96b3a333951cfb82db49d6c35ff6ea9c5a137f05187ae682ce'
 )

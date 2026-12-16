@@ -1,6 +1,6 @@
 pkgname="carbonio-prometheus-consul-exporter"
 pkgver="0.13.0"
-pkgrel="4"
+pkgrel="5"
 pkgdesc="Consul exporter for open-source systems monitoring and alerting toolkit"
 maintainer="Zextras <packages@zextras.com>"
 url="https://zextras.com"
@@ -20,7 +20,7 @@ source_aarch64=("https://github.com/prometheus/consul_exporter/releases/download
 source_x86_64=("https://github.com/prometheus/consul_exporter/releases/download/v${pkgver}/consul_exporter-${pkgver}.linux-amd64.tar.gz")
 sha256sums=(
   '12cde7935c8af235f29dcd957c26ecca72ed147fc634c6fe0e48dc5c80105089'
-  '6216f5acfa326d18df70c6e36448e1a4f9b9126f153924a1d9cb2fb05ba42005'
+  '26f12229832f960a6487d7876b36821e855683dc873b1daf2a93db12b303bc06'
   '22ab370870207175733f2afe3ffabf061df3c6716214db942af65d7d984dd9ab'
 )
 sha256sums_aarch64=('a5ecc969647cc67f171eff13468e25fe713f95a8af4135e1c0cf716a64c5474f')

@@ -1,6 +1,6 @@
 pkgname="carbonio-prometheus-nginx-exporter"
 pkgver="1.5.3"
-pkgrel="1"
+pkgrel="2"
 pkgdesc="Nginx exporter for open-source systems monitoring and alerting toolkit"
 maintainer="Zextras <packages@zextras.com>"
 url="https://zextras.com"
@@ -21,7 +21,7 @@ source_aarch64=("https://github.com/nginx/nginx-prometheus-exporter/releases/dow
 source_x86_64=("https://github.com/nginx/nginx-prometheus-exporter/releases/download/v${pkgver}/nginx-prometheus-exporter_${pkgver}_linux_amd64.tar.gz")
 sha256sums=(
   '6927553baccafe09cb9ba0a9117020c9099b2edc68865b5e8a7b78797fafcf08'
-  '195baf15dcab360b6093d9d918b8b8cdba7df9abd12dad2973e104c3e1ca3cee'
+  '57abdade14ec4261f7ca8775552bf31eccfcbae00c6ab1c7559ee7b43b6e301a'
   '9e0174bfd8187d9b324cce8b70f47b10c12522629e97dbb1cd239281d3f608f1'
 )
 sha256sums_aarch64=('a0b1a5f5bba09483bd2e04c759c1a75fffe46ca72c0314ee2bb925d1742ff23b')

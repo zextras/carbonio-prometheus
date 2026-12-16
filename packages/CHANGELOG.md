@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file. 
 
 
+### [0.16.1] (2026-12-16)
+
+
+### Bug Fixes
+* Fixed systemd dependencies for Prometheus services and exporters to ensure they are started correctly after stopping and starting `carbonio.target`
+
+
 ### [0.16.0] (2026-11-30)
 
 
