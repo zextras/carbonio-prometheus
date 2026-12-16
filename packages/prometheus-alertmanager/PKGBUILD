@@ -1,6 +1,6 @@
 pkgname="carbonio-prometheus-alertmanager"
 pkgver="0.35.1"
-pkgrel="1"
+pkgrel="2"
 pkgdesc="Alert manager exporter for open-source systems monitoring and alerting toolkit"
 maintainer="Zextras <packages@zextras.com>"
 url="https://zextras.com"
@@ -39,7 +39,7 @@ sha256sums=(
   '34b0850a3afd77765fe4b3cca2fffd95564087fb465a39bd8a4e3a7a98a3c17f'
   '8ca890f9482a55b613f25d120f4099d97109e189324085e971cd02c0b6ea6174'
   '59285ebe2d49e29a295fa787bb248a8df91413da51aaa47f97e2b714ef197426'
-  '11ccd9b69987a8821e20dd56ab68d5b1cadf12bfdc4ef312b1a3c872d7994bb5'
+  '76777dee431cf6de91d7d812535207d4e1de6abee53e9a93b328a96518eac9d6'
 )
 sha256sums_x86_64=(
   '626bb9ae4486e14044705a6d6a0394f2ad8e3bf40df918f18f15b3d3775aa069'

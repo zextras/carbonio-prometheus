@@ -14,4 +14,4 @@ ExecStart=/usr/bin/carbonio-prometheus-openldap-exporter
 Restart=always
 
 [Install]
-WantedBy=multi-user.target
+WantedBy=multi-user.target carbonio.target

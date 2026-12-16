@@ -3,7 +3,7 @@ pkgname="carbonio-prometheus-clamav-exporter"
 pkgdesc="Prometheus-Exporter for ClamAV"
 pkgver="1.0.1"
 maintainer="Zextras <packages@zextras.com>"
-pkgrel="1"
+pkgrel="2"
 section="mail"
 priority="optional"
 arch=('aarch64' 'x86_64')
@@ -21,7 +21,7 @@ source=(
 )
 sha256sums=(
   '61c03a22c520d391e3f462f04d9b2075e234b9d372ba8c8afab74dd31188f7ae'
-  '7719a32622d122af74962caeddd5eeba95ff42a7ac514b87b122d3939bbd16b6'
+  '1215a48714ffa8aee7daf12d0ef38545f04e36e0f2f1f92f01f5c7d120139378'
   '0fad2f12077e9065ab08daf91d49c67cf7cca98cd77b940242759c7bbf4ab404'
   '0fc91310e2c3140bd90b2fad62f497d8e7432cf3a2a8ab3a034b45958e01012a'
 )

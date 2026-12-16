@@ -1,6 +1,6 @@
 pkgname="carbonio-prometheus-postgres-exporter"
 pkgver="0.21.1"
-pkgrel="1"
+pkgrel="2"
 pkgdesc="Postgres exporter for open-source systems monitoring and alerting toolkit"
 maintainer="Zextras <packages@zextras.com>"
 url="https://zextras.com"
@@ -23,7 +23,7 @@ source_aarch64=("https://github.com/prometheus-community/postgres_exporter/relea
 source_x86_64=("https://github.com/prometheus-community/postgres_exporter/releases/download/v${pkgver}/postgres_exporter-${pkgver}.linux-amd64.tar.gz")
 sha256sums=(
   '0457f61bdf2818ee80d220a42a67d79f449c9caa47f7133b3ccab72a7db5dd71'
-  '2307d2bed92d80c41cdcf3c65cdc95e57329dd28c7fa9913b0c1571598e3cc70'
+  'e3976a302709a60b0e84c8b1866dc6ee619e9c7538f41fc1ddcc697d4b57955f'
   'cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b'
   '634fd8048f73aeb1e92b4f700b82615b1cc2e0f634dd202eac4b58c419d4ec00'
   'c3e7d64c4f1a579d0a9d7acb82499ec8d03370511824a4ed61293c28a7611515'
