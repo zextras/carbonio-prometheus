@@ -18,13 +18,15 @@ scrape_configs:
         separator: ":"
         target_label: __address__
 
-  - job_name: "docs"
+  - job_name: "docs-editor"
     metrics_path: /services/docs/editor/cool/getMetrics
     consul_sd_configs:
       - server: "localhost:8500"
         token: "{{ consultoken }}"
         services:
           - "carbonio-docs-editor"
+        tags:
+          - "prometheus-exporter"
     relabel_configs:
       - source_labels: ["__meta_consul_node"]
         regex: "(agent|server)-(.+)-{{ consulhostsdomain }}"
@@ -33,6 +35,10 @@ scrape_configs:
       - source_labels: [__meta_consul_address, __meta_consul_service_metadata_prom_port]
         separator: ":"
         target_label: __address__
+    metric_relabel_configs:
+      - source_labels: [__name__]
+        regex: "doc_.*"
+        action: drop
 
   - job_name: "files"
     metrics_path: /internal/metrics
