@@ -71,6 +71,29 @@ scrape_configs:
       - target_label: target_type
         replacement: exporter
 
+  - job_name: "rabbitmq-detailed"
+    metrics_path: /metrics/detailed
+    params:
+      family:
+        - queue_coarse_metrics
+        - queue_consumer_count
+        - exchange_metrics
+    consul_sd_configs:
+      - server: "localhost:8500"
+        token: "{{ consultoken }}"
+        datacenter: "dc1"
+        services:
+          - "carbonio-prometheus-rabbit-exporter"
+        tags:
+          - "prometheus-exporter"
+    relabel_configs:
+      - source_labels: ["__meta_consul_node"]
+        regex: "(agent|server)-(.+)-{{ consulhostsdomain }}"
+        replacement: "$2.{{ hostsdomain }}"
+        target_label: instance
+      - target_label: target_type
+        replacement: exporter
+
   - job_name: "postfix"
     consul_sd_configs:
       - server: "localhost:8500"
