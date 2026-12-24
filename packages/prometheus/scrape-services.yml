@@ -73,6 +73,8 @@ scrape_configs:
         token: "{{ consultoken }}"
         services:
           - "carbonio-docs-connector"
+        tags:
+          - "prometheus-exporter"
     relabel_configs:
       - source_labels: ["__meta_consul_node"]
         regex: "(agent|server)-(.+)-{{ consulhostsdomain }}"
