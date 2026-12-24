@@ -161,3 +161,49 @@ scrape_configs:
         regex: "(agent|server)-(.+)-"
         replacement: "$2."
         target_label: instance
+
+  - job_name: "rabbitmq"
+    consul_sd_configs:
+      - server: "localhost:8500"
+        token: "{{ consultoken }}"
+        datacenter: "dc1"
+        services:
+          - "carbonio-message-broker"
+        tags:
+          - "prometheus-exporter"
+    relabel_configs:
+      - source_labels: ["__meta_consul_node"]
+        regex: "(agent|server)-(.+)-{{ consulhostsdomain }}"
+        replacement: "$2.{{ hostsdomain }}"
+        target_label: instance
+      - source_labels: [__meta_consul_address, __meta_consul_service_metadata_prom_port]
+        separator: ":"
+        target_label: __address__
+      - target_label: target_type
+        replacement: exporter
+
+  - job_name: "rabbitmq-detailed"
+    metrics_path: /metrics/detailed
+    params:
+      family:
+        - queue_coarse_metrics
+        - queue_consumer_count
+        - exchange_metrics
+    consul_sd_configs:
+      - server: "localhost:8500"
+        token: "{{ consultoken }}"
+        datacenter: "dc1"
+        services:
+          - "carbonio-message-broker"
+        tags:
+          - "prometheus-exporter"
+    relabel_configs:
+      - source_labels: ["__meta_consul_node"]
+        regex: "(agent|server)-(.+)-{{ consulhostsdomain }}"
+        replacement: "$2.{{ hostsdomain }}"
+        target_label: instance
+      - source_labels: [__meta_consul_address, __meta_consul_service_metadata_prom_port_detailed]
+        separator: ":"
+        target_label: __address__
+      - target_label: target_type
+        replacement: exporter
