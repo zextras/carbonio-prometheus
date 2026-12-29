@@ -76,6 +76,24 @@ scrape_configs:
         separator: ":"
         target_label: __address__
 
+  - job_name: "user-management"
+    metrics_path: /internal/metrics
+    consul_sd_configs:
+      - server: "localhost:8500"
+        token: "{{ consultoken }}"
+        services:
+          - "carbonio-user-management"
+        tags:
+          - "prometheus-exporter"
+    relabel_configs:
+      - source_labels: ["__meta_consul_node"]
+        regex: "(agent|server)-(.+)-{{ consulhostsdomain }}"
+        replacement: "$2.{{ hostsdomain }}"
+        target_label: instance
+      - source_labels: [__meta_consul_address, __meta_consul_service_metadata_prom_port]
+        separator: ":"
+        target_label: __address__
+
   - job_name: "docs-connector"
     metrics_path: /internal/metrics
     consul_sd_configs:
